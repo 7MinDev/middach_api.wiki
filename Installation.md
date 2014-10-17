@@ -76,9 +76,13 @@ Nun sollte man das Projekt unter der URL `http://middach.dev:8000` im Browser au
 
 ## 1. Composer
 
+_(Falls noch nicht geschehen, [composer](https://getcomposer.org/download/) installieren)_
+
 _Alles weitere passiert jetzt in dem Projekt-Verzeichnis, nicht mehr im Homestead-Verzechnis._
 
 `composer install`  
 `composer update`
+
+Damit werden alle Packages, die benötigt werden, installieren.
 
 _Fortsetzung folgt..._
