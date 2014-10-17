@@ -72,13 +72,13 @@ Im Homestead-Verzeichnis
 `vagrant up`
 
 ausführen. Der erste Start dauert etwas, die nächsten Male sollte das ruck-zuck gehen.
-Nun sollte man das Projekt unter der URL `http://middach.dev:8000` im Browser aufrufbar sein.
+Nun sollte man das Projekt unter der URL `http://middach.dev:8000` im Browser aufrufen können.
 
 ## 1. Composer
 
 _Alles weitere passiert jetzt in dem Projekt-Verzeichnis, nicht mehr im Homestead-Verzechnis._
 
-`composer install`
+`composer install`  
 `composer update`
 
 _Fortsetzung folgt..._
