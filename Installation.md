@@ -83,6 +83,6 @@ _Alles weitere passiert jetzt in dem Projekt-Verzeichnis, nicht mehr im Homestea
 `composer install`  
 `composer update`
 
-Damit werden alle Packages, die benötigt werden, installieren.
+Damit werden alle Packages, die benötigt werden, installiert.
 
 _Fortsetzung folgt..._
