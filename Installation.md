@@ -74,15 +74,54 @@ Im Homestead-Verzeichnis
 ausführen. Der erste Start dauert etwas, die nächsten Male sollte das ruck-zuck gehen.
 Nun sollte man das Projekt unter der URL `http://middach.dev:8000` im Browser aufrufen können.
 
-## 1. Composer
+## 1. Datenbank
+
+### Verbindung
+
+Mit Sequel (o.ä. Tools) und folgenden Verbindungsdaten kann man sich mit der Datenbank verbinden:
+
+![](http://new.tinygrab.com/3f6ff94c6d7b165373151b858f4d8a246ad77527b0.png)
+
+*Host:* 127.0.0.1  
+*Benutzer:* Homestead _oder_ root  
+*Passwort:* secret  
+*Port:* 33060  
+
+### Datenbank anlegen
+
+Datenbank anlegen mit beliebigen Namen (Namen merken!) und evtl. einem neuem Benutzer wenn ihr das wollt.
+
+### Datenbank-Konfiguration
+
+Eine Datei mit dem Namen `.env.local.php` im *Root-Verzeichnis* (wichtig, _nicht_ /app!) des middach-Projektes anlegen mit folgendem Inhalt:
+
+```php
+<?php
+return [
+    'DB_HOST' => 'localhost',
+    'DB_USER' => '<Hier euer DB-User oder root/Homestead>',
+    'DB_PASS' => '<Hier das Passwort oder secret>',
+    'DB_NAME' => '<Euer Datenbankname>',
+];
+```
+
+(Man kann z.B. für alles einfach 'middach' nehmen)
+
+## 2. Composer
 
 _(Falls noch nicht geschehen, [composer](https://getcomposer.org/download/) installieren)_
 
-_Alles weitere passiert jetzt in dem Projekt-Verzeichnis, nicht mehr im Homestead-Verzechnis._
 
+`cd /pfad/zu/dem/projekt/middach_api`  
 `composer install`  
 `composer update`
 
 Damit werden alle Packages, die benötigt werden, installiert.
 
-_Fortsetzung folgt..._
+## 3. Migrationen und Seeds
+
+Datenbank-Migrationen ausführen
+
+`php artisan migrate --package=cartalyst/sentinel`  
+`php artisan migrate`
+`php artisan db:seed`
