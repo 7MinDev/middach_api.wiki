@@ -123,5 +123,5 @@ Damit werden alle Packages, die benötigt werden, installiert.
 Datenbank-Migrationen ausführen
 
 `php artisan migrate --package=cartalyst/sentinel`  
-`php artisan migrate`
+`php artisan migrate`  
 `php artisan db:seed`
