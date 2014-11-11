@@ -109,8 +109,18 @@ return [
 
 ## 2. Composer
 
-_(Falls noch nicht geschehen, [composer](https://getcomposer.org/download/) installieren)_
+Falls noch nicht geschehen, in die VM einloggen.  
+ 
+Das geht mit  
+`ssh vagrant@127.0.0.1 -p 2222`  
 
+oder man legt sich ein alias in sein `.bash_profile` an:  
+
+`alias vm=ssh vagrant@127.0.0.1 -p 2222`  
+
+und dann per `vm` mit der VM verbinden.
+
+### Composer Packages installieren
 
 `cd /pfad/zu/dem/projekt/middach_api`  
 `composer install`  
