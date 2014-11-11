@@ -122,6 +122,8 @@ und dann per `vm` mit der VM verbinden.
 
 ### Composer Packages installieren
 
+_Vor dem ersten Install bitte mich anschreiben, damit ich euch meinen Github-OAuth-Token gebe. Das Package "Sentinel" befindet sich in einem private Repository und kann sonst nicht gecloned werden._
+
 `cd /pfad/zu/dem/projekt/middach_api`  
 `composer install`  
 `composer update`
